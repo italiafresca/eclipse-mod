@@ -1,0 +1,9 @@
+{
+	"commands.eclipse.started": "Eclissi avviata: %s secondi in tutto, %s di totalità.",
+	"commands.eclipse.stopping": "L'eclissi si sta chiudendo.",
+	"commands.eclipse.none_running": "Non c'è nessuna eclissi in corso in questa dimensione.",
+	"commands.eclipse.totality_too_long": "La totalità è troppo lunga: al massimo %s secondi per questa durata.",
+	"commands.eclipse.night_warning": "Attenzione: il sole non è alto, l'eclissi non si vedrà finché non sorge.",
+	"commands.eclipse.status_idle": "Nessuna eclissi in corso.",
+	"commands.eclipse.status_running": "Eclissi in corso: sole coperto al %s%%, mancano %s secondi."
+}

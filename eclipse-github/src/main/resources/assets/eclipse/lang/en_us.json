@@ -1,0 +1,9 @@
+{
+	"commands.eclipse.started": "Eclipse started: %s seconds total, %s of totality.",
+	"commands.eclipse.stopping": "The eclipse is winding down.",
+	"commands.eclipse.none_running": "No eclipse is running in this dimension.",
+	"commands.eclipse.totality_too_long": "Totality is too long: at most %s seconds for this duration.",
+	"commands.eclipse.night_warning": "Heads up: the sun is not up, so the eclipse will not be visible until it rises.",
+	"commands.eclipse.status_idle": "No eclipse running.",
+	"commands.eclipse.status_running": "Eclipse running: sun %s%% covered, %s seconds left."
+}

@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "eclipse",
+	"version": "${version}",
+	"name": "Eclipse",
+	"description": "Un comando avvia un'eclissi solare: la luna attraversa il cielo, copre il sole e il mondo si oscura gradualmente. Nessuno shader e nessuna texture aggiunta: usa solo gli sprite vanilla di sole e luna.",
+	"authors": [
+		"Michele"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.michele.eclipse.Eclipse"
+		],
+		"client": [
+			"com.michele.eclipse.client.EclipseClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "eclipse.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
